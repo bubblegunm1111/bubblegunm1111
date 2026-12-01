@@ -16,7 +16,7 @@
 
 ## ✨ About Me
 
-I'm a passionate Software Developer who lives at the intersection of **Game Development** and **Mobile Architecture**. I love building experiences that are mathematically robust under the hood (thanks to my love for C++) while being vibrant and engaging on the screen.
+I'm a passionate Software Developer who lives at the intersection of Game Development and Software engineer. I love building engaging, creative projects.
 
 Whether I'm writing rendering loops for 2D shooters or architecting backend systems for a social media app, I am constantly learning, iterating, and bringing my ideas to life.
 
